@@ -1,5 +1,3 @@
-Welcome to the digital-goliath wiki!
-
 ## Install via Chrome website with this URL:
 1. https://chromewebstore.google.com/detail/digital-goliath-checklist/ldllpbhobnocllckmimoodgcmccaijmo
 
